@@ -7,7 +7,6 @@ import AuthNavigation from './src/navigations/AuthNaigation';
 import MainNavigation from './src/navigations/MainNaigation';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-
 function App() {
   const [isSplash, setIsSplash] = useState(true);
   const [isLogin ,setLogin] = useState(false)
